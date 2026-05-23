@@ -6,7 +6,7 @@
 
 
 - <h2>Languages and Frameworks</h2>
-[![My Skills](https://skillicons.dev/icons?i=python,java,nodejs,mongodb,azure,aws,html,css,react,spring,javascript,flutter&perline=6)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,java,nodejs,mongodb,postgres,azure,aws,html,css,react,spring,javascript,express,flutter&perline=6)](https://skillicons.dev)
 
 - <h2>Tools</h2>
 [![My Skills](https://skillicons.dev/icons?i=pycharm,postman,npm,docker,linkedin,idea,git,github&perline=6)](https://skillicons.dev)
