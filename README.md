@@ -1,8 +1,7 @@
 - <h1 align:"center">👋 Hi there, I’m Pubudu WCM </h1>
 - 👀 I’m interested in full stack desktop and web application development.
-- 🌱 I’m currently learning Sri Lanka Technological Campus (undergraduate)
-- 💞️ I’m looking to collaborate on ... 
-- 📫 How to reach me ...
+- 🌱 I’m Applied Information Technology graduate with 3.5 GPA.
+- 📫 How to reach me pubudulakshan72@gmail.com
 
 
 - <h2>Languages and Frameworks</h2>
